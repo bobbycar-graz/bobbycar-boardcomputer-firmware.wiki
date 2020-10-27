@@ -67,3 +67,9 @@ lib_compat_mode = ${feedc0de.lib_compat_mode}
 build_unflags = ${feedc0de.build_unflags}
 build_flags = ${feedc0de.build_flags}
 ```
+
+# Webserver
+Enables a webserver on port 80, allows for full remote control of the onboard display.
+```
+  -DFEATURE_WEBSERVER
+```
